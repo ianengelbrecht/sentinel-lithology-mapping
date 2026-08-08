@@ -1,0 +1,22 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Unsupervised spectral class</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>0.5416666666666667</HistMin>
+        <HistMax>12.45833333333333</HistMax>
+        <BucketCount>12</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>790402|259080|533401|415063|351144|371784|417490|12544|87412|323966|463081|720278</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_MAXIMUM">12</MDI>
+      <MDI key="STATISTICS_MEAN">6.1828935792711</MDI>
+      <MDI key="STATISTICS_STDDEV">3.9622382423664</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">99.72</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

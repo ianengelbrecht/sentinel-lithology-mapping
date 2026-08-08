@@ -13,7 +13,4 @@ wheels/
 .env
 
 # Data
-sentinel2_download/
-classification/
-steinkopf_download/
-steinkopf_classification/
+downloads/
